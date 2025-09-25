@@ -206,13 +206,7 @@ function exportPDF(type) {
     });
     y = doc.lastAutoTable.finalY + 10;
 
-    /* ---------- DIALOGUES ---------- */
-    doc.setTextColor(...jaune);
-    doc.text("Dialogues clés", left, y);
-    y += 6;
-    doc.setTextColor(0,0,0);
-    y = writeBlock(doc, (document.getElementById('film-dialogues')?.value || '(non renseigné)'), left, y, 180, 6);
-    y += 4;
+
 
     /* ---------- CONCLUSION ---------- */
     doc.setTextColor(...jaune);
@@ -298,3 +292,4 @@ window.removeActe = removeActe;
 window.addPartie = addPartie;
 window.removePartie = removePartie;
 window.exportPDF = exportPDF;
+
