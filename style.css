@@ -1,0 +1,162 @@
+/* ---- Styles généraux ---- */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+/* ---- En-tête ---- */
+header {
+  background: #00A99D; /* vert principal */
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  border-bottom: 6px solid #FFD700; /* soulignement jaune */
+}
+header h1 { margin: 0; font-size: 1.8em; }
+header h2 { margin: 0; font-size: 1.1em; font-weight: normal; }
+
+/* ---- Bandeau image ---- */
+.bandeau {
+  text-align: center;
+  margin: 10px 0 20px 0;
+}
+.bandeau img {
+  max-width: 100%;
+  height: auto;
+  border-bottom: 4px solid #FFD700;
+}
+
+/* ---- Navigation ---- */
+nav {
+  display: flex;
+  justify-content: center;
+  background: #00A99D;
+}
+nav button {
+  flex: 1;
+  padding: 15px;
+  border: none;
+  background: #00A99D;
+  color: white;
+  cursor: pointer;
+  font-size: 1em;
+  transition: background 0.3s;
+}
+nav button:hover,
+nav button.active {
+  background: #FFD700;
+  color: #000;
+  font-weight: bold;
+}
+
+/* ---- Sections ---- */
+section {
+  display: none;
+  padding: 20px;
+  background: white;
+  margin: 20px auto;
+  max-width: 900px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+section.active { display: block; }
+
+h3 {
+  border-left: 8px solid #00A99D;
+  padding-left: 10px;
+  color: #00A99D;
+}
+h4 { margin-top: 25px; color: #00A99D; }
+
+/* ---- Formulaires ---- */
+label {
+  font-weight: bold;
+  display: block;
+  margin-top: 15px;
+}
+textarea,
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  resize: vertical;
+}
+
+/* ---- Table des personnages ---- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: center;
+}
+th {
+  background: #00A99D;
+  color: white;
+}
+
+/* ---- Boutons ---- */
+.add-btn {
+  margin-top: 10px;
+  padding: 8px 12px;
+  background: #00A99D;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.add-btn:hover {
+  background: #FFD700;
+  color: #000;
+  font-weight: bold;
+}
+button { cursor: pointer; }
+
+/* ---- Actes ---- */
+.acte {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #f9f9f9;
+}
+
+/* ---- Structure musicale ---- */
+.partie {
+  margin-bottom: 15px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #f9f9f9;
+}
+.partie select {
+  margin-top: 5px;
+  padding: 6px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+/* ---- Bouton export ---- */
+.export-btn {
+  display: block;
+  margin: 30px auto;
+  padding: 12px 20px;
+  font-size: 1em;
+  border: none;
+  background: #00A99D;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.export-btn:hover {
+  background: #FFD700;
+  color: #000;
+  font-weight: bold;
+}

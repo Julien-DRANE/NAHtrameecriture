@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Concours Non au harcèlement - Outil d'écriture</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Concours « Non au harcèlement »</h1>
+    <h2>Outil d’écriture : scénario & chanson</h2>
+
+  </header>
+
+  <!-- Bandeau image -->
+  <div class="bandeau">
+    <img src="assets/images/2021-bandeau-nah-v5-jpg-95752.jpg" alt="Non au harcèlement">
+  </div>
+
+  <nav>
+    <button class="tab active" data-target="film">🎬 Scénario de mini-film</button>
+    <button class="tab" data-target="chanson">🎵 Chanson et clip</button>
+  </nav>
+
+  <!-- Section Film -->
+  <section id="film" class="active">
+    <h3>Trame pour un scénario de mini-film</h3>
+
+    <label>Titre du film</label>
+    <input type="text" id="film-title">
+
+    <label>Message principal</label>
+    <textarea id="film-message"></textarea>
+
+    <!-- Personnages -->
+    <h4>Personnages</h4>
+    <table id="personnages-table">
+      <thead>
+        <tr>
+          <th>Nom</th>
+          <th>Rôle</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="personnages-body">
+        <tr>
+          <td><input type="text" placeholder="Nom"></td>
+          <td><input type="text" placeholder="Rôle"></td>
+          <td><button onclick="removeRow(this)">❌</button></td>
+        </tr>
+      </tbody>
+    </table>
+    <button class="add-btn" onclick="addPersonnage()">➕ Ajouter un personnage</button>
+
+    <!-- Actes -->
+    <h4>Actes du film</h4>
+    <div id="actes-container">
+      <div class="acte">
+        <label>Acte 1</label>
+        <textarea></textarea>
+        <button onclick="removeActe(this)">❌ Supprimer cet acte</button>
+      </div>
+    </div>
+    <button class="add-btn" onclick="addActe()">➕ Ajouter un acte</button>
+
+
+
+    <label>Conclusion / message final</label>
+    <textarea id="film-conclusion"></textarea>
+
+    <button class="export-btn" onclick="exportPDF('film')">📄 Exporter en PDF</button>
+  </section>
+
+    <!-- Section Chanson -->
+  <section id="chanson">
+    <h3>Trame pour une chanson et un clip</h3>
+    <label>Titre de la chanson</label>
+    <input type="text" id="song-title">
+    
+    <label>Message / émotion à transmettre</label>
+    <textarea id="song-message"></textarea>
+    
+    <!-- Structure musicale -->
+    <h4>Structure musicale</h4>
+    <div id="structure-container">
+      <div class="partie">
+        <label>Partie 1</label>
+        <select>
+          <option value="Couplet">Couplet</option>
+          <option value="Refrain">Refrain</option>
+          <option value="Pont">Pont</option>
+          <option value="Outro">Outro</option>
+        </select>
+        <textarea placeholder="Texte..."></textarea>
+        <button onclick="removePartie(this)">❌ Supprimer</button>
+      </div>
+    </div>
+    <button class="add-btn" onclick="addPartie()">➕ Ajouter une partie</button>
+
+    <label>Ambiance musicale souhaitée</label>
+    <textarea id="song-ambiance"></textarea>
+    
+    <label>Idées de mise en scène pour le clip</label>
+    <textarea id="song-clip"></textarea>
+    
+    <button class="export-btn" onclick="exportPDF('chanson')">📄 Exporter en PDF</button>
+  </section>
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.25/jspdf.plugin.autotable.min.js" defer></script>
+<script src="script.js" defer></script>
+</body>
+</html>
